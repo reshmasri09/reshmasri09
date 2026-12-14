@@ -1,119 +1,100 @@
-\<h1 align="center">Hi 👋, I'm Biddika Reshmasri\</h1>
+# Hi there, I'm Reshmasri! 👋
 
-\<h3 align="center">Python Full Stack Developer | Data Analyst | Generative AI Enthusiast\</h3>
+### Python Full Stack Developer | Data Analyst | Generative AI Enthusiast
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/reshmasri-biddika-1461912b8/](https://www.linkedin.com/in/reshmasri-biddika-1461912b8/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">   \</a>   \<a href="mailto\:reshmasribiddika\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">   \</a>   \<a href="[https://github.com/reshmasri09](https://github.com/reshmasri09)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub">   \</a> \</p>
+🎓 Computer Science Engineering Graduate  
+💻 Interested in Python Development, Web Technologies, Data Analytics and AI.  
+🌱 Currently pursuing **Python Full Stack with Generative AI training at NxtWave**.  
+🚀 Passionate about learning new technologies and building practical projects.
 
 ---
 
-## 👩‍💻 About
+## 👩‍💻 About Me
 
-- 🎓 Computer Science Engineering graduate (2026).
-- 🐍 Currently pursuing Python Full Stack with Generative AI training at NxtWave.
-- 📊 Completed a 5-month Data Analytics internship at Labmentix.
-- 💻 Interested in Python development, web technologies and AI-powered applications.
-- 🤖 Exploring Generative AI and emerging technologies.
-- 🚀 Passionate about building practical applications and solving real-world problems.
-- 🎯 Aspiring to grow as a Python Full Stack Developer.
+- 🎓 B.Tech graduate in Computer Science and Engineering.
+- 💼 Completed a Data Analytics internship at **Labmentix**.
+- 🐍 Interested in Python programming and full-stack development.
+- 📊 Have hands-on experience with data analysis and visualization.
+- 🤖 Exploring Generative AI and prompt engineering.
+- 🎯 Focused on improving my technical skills and building real-world applications.
 
-## 🛠️ Tech Stack
+---
+
+## 🛠️ Technical Skills
 
 **Programming Languages**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-\
+**Web Technologies**
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-**Frontend Development**
+**Data Analytics**
 
-\
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
+**Databases & Tools**
 
-**Backend Development**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-
-\
-
-
-**Database**
-
-
-\
-
-
-**Data Analytics & Python Libraries**
-
-
-
-\
-
-
-**Tools**
-
-
-
-
-\
-
+---
 
 ## 🚀 Featured Projects
 
 ### 1. FarmLedger – Decentralized Land Registration System
-
-- Developed a blockchain-based platform for secure and transparent land registration.
-- Integrated smart contracts to manage land ownership records.
-- Used IPFS for decentralized document storage.
-- Explored machine learning techniques for detecting fraudulent land records.
-
-**Tech Stack:** Python, Django, Solidity, Ethereum, IPFS, Machine Learning
+- Developed an academic project focused on decentralized land registration.
+- Explored blockchain technology, smart contracts and IPFS.
+- Included an AI-based approach for detecting fraudulent activities.
 
 ### 2. Predicting Customer Lifetime Value
-
-- Analyzed customer transaction data to understand purchasing behavior.
-- Applied K-Means clustering to segment customers.
-- Developed a Random Forest regression model to predict customer lifetime value.
-- Built an interactive application using Streamlit.
-
-**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, K-Means, Random Forest, Streamlit
+- Built a machine learning project to predict customer lifetime value.
+- Used Python, Pandas and NumPy for data processing.
+- Explored K-Means clustering and Random Forest regression.
+- Used Streamlit for application development.
 
 ### 3. Dubai House Price Analysis
-
-- Analyzed Dubai housing data to identify property price trends.
-- Performed data cleaning and exploratory data analysis.
-- Used data visualization techniques to understand housing patterns.
-- Explored machine learning approaches for house price prediction.
-
-**Tech Stack:** Python, Pandas, NumPy, Data Visualization, Machine Learning
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=reshmasri09&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=reshmasri09\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=reshmasri09&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=reshmasri09\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages">
-\</p>
-
-## 📈 Contribution Graph
-
-\<p align="center">
-&#x20; \<img src="[https://ghchart.rshah.org/409ba5/reshmasri09](https://ghchart.rshah.org/409ba5/reshmasri09)" alt="GitHub Contribution Graph">
-\</p>
-
-## 🎓 Certifications & Training
-
-- Python Development – Talent Shine India Pvt. Ltd. in collaboration with APSCHE.
-- Data Analytics Internship – Labmentix Pvt. Ltd.
-- Employability Skills Training Programme – Mahindra Pride Classroom, Naandi Foundation.
-- Python Full Stack with Generative AI – NxtWave (Ongoing).
-
-## 🤝 Let's Connect
-
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/reshmasri-biddika-1461912b8/)
-- 💻 GitHub: [reshmasri09](https://github.com/reshmasri09)
-- 📧 Email: [reshmasribiddika@gmail.com](mailto\:reshmasribiddika@gmail.com)
+- Performed data analysis on Dubai housing data.
+- Explored property-related patterns and insights through data analysis.
 
 ---
 
-\<p align="center">
-&#x20; \<b>✨ Learning, Building and Growing Every Day! ✨\</b>
-\</p>
+## 📊 GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=reshmasri09&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=reshmasri09&layout=compact&theme=tokyonight)
+
+---
+
+## 📚 Certifications & Training
+
+- Python Full Stack with Generative AI – NxtWave *(Ongoing)*
+- Data Analytics Internship – Labmentix
+- Python Development Internship – Talent Shine India Pvt. Ltd. in collaboration with APSCHE
+- Employability Skills Training Programme – Mahindra Pride Classroom, Naandi Foundation
+
+---
+
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/reshmasri-biddika-1461912b8/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/reshmasri09)
+
+📧 **Email:** reshmasribiddika@gmail.com
+
+---
+
+⭐ *Thanks for visiting my GitHub profile!*
